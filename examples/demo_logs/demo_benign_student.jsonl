@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-10T09:00:00", "event": "session_start", "username": "student", "role": "student"}
+{"timestamp": "2026-12-10T09:00:02", "event": "auth", "username": "student", "role": "student", "auth_method": "password", "success": true}
+{"timestamp": "2026-12-10T09:00:10", "event": "command", "command": "whoami", "status": "allowed", "reason": null, "output": "student", "role": "student"}
+{"timestamp": "2026-12-10T09:00:18", "event": "command", "command": "cat notes.txt", "status": "allowed", "reason": null, "output": "Lab 4 instructions", "role": "student"}
+{"timestamp": "2026-12-10T09:01:05", "event": "session_end"}

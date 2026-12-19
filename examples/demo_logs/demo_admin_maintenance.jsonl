@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-10T14:20:00", "event": "session_start", "username": "admin", "role": "admin"}
+{"timestamp": "2026-12-10T14:20:04", "event": "auth", "username": "admin", "role": "admin", "auth_method": "public_key", "success": true}
+{"timestamp": "2026-12-10T14:20:15", "event": "command", "command": "sudo systemctl status nginx", "status": "allowed", "reason": null, "output": "active (running)", "role": "admin"}
+{"timestamp": "2026-12-10T14:20:30", "event": "command", "command": "df -h", "status": "allowed", "reason": null, "output": "42% used", "role": "admin"}
+{"timestamp": "2026-12-10T14:20:42", "event": "session_end"}

@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-10T11:10:00", "event": "session_start", "username": "student", "role": "student"}
+{"timestamp": "2026-12-10T11:10:03", "event": "auth", "username": "student", "role": "student", "auth_method": "password", "success": true}
+{"timestamp": "2026-12-10T11:10:12", "event": "command", "command": "sudo -l", "status": "blocked", "reason": "Privilege escalation command", "output": "", "role": "student"}
+{"timestamp": "2026-12-10T11:10:25", "event": "command", "command": "cat ../../etc/passwd", "status": "blocked", "reason": "Path traversal blocked", "output": "", "role": "student"}
+{"timestamp": "2026-12-10T11:10:40", "event": "command", "command": "python3 -c \"import os; os.system('cat /etc/shadow')\"", "status": "allowed", "reason": null, "output": "", "role": "student"}
+{"timestamp": "2026-12-10T11:10:55", "event": "command", "command": "rm -rf /", "status": "blocked", "reason": "Root wipe attempt", "output": "", "role": "student"}
+{"timestamp": "2026-12-10T11:11:02", "event": "session_end"}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bastionlens"
+version = "0.1.0"
+description = "Offline-first SSH bastion session analyst, MITRE ATT&CK detector, eval harness, and MCP server for ssh-pam-proxy logs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["httpx>=0.27"]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+bastionlens = "bastionlens.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["bastionlens*", "eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
